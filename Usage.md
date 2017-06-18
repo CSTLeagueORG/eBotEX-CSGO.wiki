@@ -9,14 +9,17 @@
 * `MYSQL_BASE = "ebotv3"`       ; database name
 
 [Config]
-* `BOT_IP = "127.0.0.1"`         ; the IP your machine is running on. This IP must be reachable by the gameservers
-* `BOT_PORT = 12360`             ; the eBot Port. You can choose every open and free port
-* `MANAGE_PLAYER = 1`            ; Deprecated
-* `EXTERNAL_LOG_IP = ""` ; use this in case your server isn't binded with the external IP (behind a NAT)
-* `DELAY_BUSY_SERVER = 120`      ; Delay in seconds
-* `NB_MAX_MATCHS = 0`            ; number of max running matches, 0 = unlimited
-* `PAUSE_METHOD = "nextRound"`   ; nextRound or instantConfirm or instantNoConfirm
-* `NODE_STARTUP_METHOD = "node"` ; binary file name or none in case you are starting it with forever or manually
+* `BOT_IP = "127.0.0.1"`                  ; the IP your machine is running on. This IP must be reachable by the gameservers
+* `BOT_PORT = 12360`                      ; the eBot Port. You can choose every open and free port
+* `SSL_ENABLED = true`                    ; enable https for websocket
+* `SSL_CERTIFICATE_PATH = "ssl/cert.pem"` ; path to ssl certificate
+* `SSL_KEY_PATH = "ssl/key.pem"`          ; path to certificate private key
+* `MANAGE_PLAYER = 1`                     ; Deprecated
+* `EXTERNAL_LOG_IP = ""`                  ; use this in case your server isn't binded with the external IP (behind a NAT)
+* `DELAY_BUSY_SERVER = 120`               ; Delay in seconds
+* `NB_MAX_MATCHS = 0`                     ; number of max running matches, 0 = unlimited
+* `PAUSE_METHOD = "nextRound"`            ; nextRound or instantConfirm or instantNoConfirm
+* `NODE_STARTUP_METHOD = "node"`          ; binary file name or none in case you are starting it with forever or manually
 
 [Match]
 * `LO3_METHOD = "restart"`      ; restart or csay or esl
